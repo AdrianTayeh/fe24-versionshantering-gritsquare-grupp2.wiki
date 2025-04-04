@@ -20,6 +20,12 @@ These features make the board interactive, user-friendly, and visually engaging.
 
 ---
 
+## Live Deployment
+
+You can access the live version of the project here: [Grit Square](https://fe24-versionshantering-gritsquare-g2.netlify.app/)
+
+---
+
 ## Purpose
 This project was created as part of the Version Control course at Grit Academy.
 Our idea was to create an interactive, user-friendly, and visually engaging messageboard.
